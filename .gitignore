@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# 临时产物与截图
+*.log
+screenshots/
+*.tmp
